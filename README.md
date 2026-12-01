@@ -2,6 +2,8 @@
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenSequence)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/sales-email-sequences?utm_source=github&utm_medium=readme&utm_campaign=OpenSequence): working internal apps you add to your workspace and adapt to your business.
+
 Outbound email campaigns where every email is approved by a person before it goes out. The first email starts from research on the person; follow-ups are written from the thread; a reply, a bounce or a booked meeting stops the sequence by itself. An open-source app template provided by [Clawnify.com](https://clawnify.com).
 
 Built with **React, Tailwind and shadcn/ui** on a **Hono API** and a **SQLite database**.
