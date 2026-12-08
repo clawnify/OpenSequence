@@ -27,9 +27,9 @@ export function Pill({ tone, children, className, title }: { tone: ColorToken; c
 /** Sticky page toolbar: the title left (with a quiet detail), actions right. */
 export function PageHeader({ title, meta, children }: { title: ReactNode; meta?: ReactNode; children?: ReactNode }) {
   return (
-    <header className="flex min-h-14 shrink-0 flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-border px-4 py-2.5 md:px-6">
+    <header className="flex min-h-10 shrink-0 flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-border px-4 py-0.5">
       <div className="flex min-w-0 items-baseline gap-2.5">
-        <h1 className="truncate text-[1.375rem] font-semibold tracking-[-0.01em]">{title}</h1>
+        <h1 className="truncate text-sm font-semibold">{title}</h1>
         {meta !== undefined && <span className="tabular truncate text-[0.8125rem] text-muted-foreground">{meta}</span>}
       </div>
       <div className="flex flex-wrap items-center gap-2">{children}</div>
